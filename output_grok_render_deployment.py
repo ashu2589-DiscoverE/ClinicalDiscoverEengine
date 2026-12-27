@@ -316,8 +316,6 @@ class LiveIntelligenceDiscoveryScraper:
                 context = p.chromium.launch_persistent_context(
                     user_data_dir=profile_path,
                     headless=True,
-                    executable_path=mac_chrome_path if os.path.exists(mac_chrome_path) else None,
-                    if not os.path.exists(mac_chrome_path) else None,
                     args=launch_args,
                     viewport={"width": 1366, "height": 768},
                     locale="en-US"
